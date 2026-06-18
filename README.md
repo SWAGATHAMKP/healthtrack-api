@@ -224,6 +224,6 @@ API will be live at `http://localhost:5000`
 **Swagatham Kumar Panigrahi**
 B.Tech CSE & IT | C.V. Raman Global University | 2026
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [linkedin.com/in/YOUR_PROFILE](https://linkedin.com/in/YOUR_PROFILE)
+- GitHub: https://github.com/SWAGATHAMKP
+- LinkedIn: https://www.linkedin.com/in/swagatham-kumar-panigrahi-78988b258/
 - Email: swagathamkp09@gmail.com
